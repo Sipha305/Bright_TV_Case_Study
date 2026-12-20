@@ -15,7 +15,7 @@ The user base is skewed towards older age groups. This is important because it a
 #### Race Distribution
 The race distribution shows a broad and diverse audience base. This diversity is a strength—it allows BrightTV to position itself as an inclusive platform with wide content appeal. It also means that segmentation and targeted content can be effective without fragmenting the audience.
 
-#### Time of Day Usage---
+#### Time of Day Usage
 Viewing is heavily concentrated in evening hours. This confirms that Bright TV is primarily a post work, leisure platform. From a growth perspective, this means promotions, notifications, and content releases should be aligned to these peak windows rather than spread evenly across the day.
 
 #### Top 10 Channels
@@ -30,5 +30,5 @@ Pulling the insights together, engagement is driven more by timing and content r
 #### Recommendations
 Based on the data, the most effective actions are to focus on early user engagement, promote high engagement content more deliberately, align campaigns to evening usage peaks, and apply different strategies on low usage days instead of treating all days equally.
 
-### Closing Remarks---
+### Closing Remarks
 The key message is that BrightTV has growth potential within its existing user base. By using behavioural insights to improve timing, curation, and engagement depth, the platform can drive subscription growth before investing heavily in new content or acquisition.
